@@ -1,0 +1,19 @@
+dbt_tutorial_dev:
+  outputs:
+    dev:
+      catalog: dbt_tutorial_dev
+      host: adb-7405610425569368.8.azuredatabricks.net
+      http_path: /sql/1.0/warehouses/ba10a93ddc187fca
+      schema: default
+      threads: 1
+      token: <your-databricks-token>
+      type: databricks
+    prod:
+      catalog: dbt_tutorial_prod
+      host: adb-7405610425569368.8.azuredatabricks.net
+      http_path: /sql/1.0/warehouses/ba10a93ddc187fca
+      schema: default
+      threads: 1
+      token: <your-databricks-token>
+      type: databricks
+  target: dev
